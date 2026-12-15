@@ -29,9 +29,10 @@ Signed-off-by: Ali Erdinc Koroglu <ali.koroglu@oss.qualcomm.com>
  qcom/qli/HAWI/Makefile.am          | 2 +-
  qcom/qli/Kaanapali/Makefile.am     | 2 +-
  qcom/qli/MAHUA/Makefile.am         | 2 +-
+ qcom/qli/MAILI/Makefile.am         | 2 +-
  qcom/qli/X1E80100/Makefile.am      | 2 +-
  qcom/qli/arduino_monza/Makefile.am | 4 ++--
- qcom/qli/nord/Makefile.am          | 2 +-
+ qcom/qli/nord/Makefile.am          | 4 ++--
  qcom/qli/qcm6490/Makefile.am       | 4 ++--
  qcom/qli/qcs615/Makefile.am        | 2 +-
  qcom/qli/qcs8275/Makefile.am       | 2 +-
@@ -41,7 +42,8 @@ Signed-off-by: Ali Erdinc Koroglu <ali.koroglu@oss.qualcomm.com>
  qcom/qli/shikra_cqs/Makefile.am    | 2 +-
  qcom/qli/shikra_iqs/Makefile.am    | 2 +-
  qcom/qli/sm8750/Makefile.am        | 2 +-
- 18 files changed, 20 insertions(+), 20 deletions(-)
+ qcom/qli/talos_lyra/Makefile.am    | 2 +-
+ 20 files changed, 23 insertions(+), 23 deletions(-)
 
 diff --git a/linux/reference/Makefile.am b/linux/reference/Makefile.am
 index 25e514c..f670368 100644
@@ -121,6 +123,19 @@ index 596127f..e433ac5 100644
  config_acdbdata_DATA = $(config_acdbdata)
  
  config_carddef = card-defs.xml
+diff --git a/qcom/qli/MAILI/Makefile.am b/qcom/qli/MAILI/Makefile.am
+index b9de134..fa5f70a 100644
+--- a/qcom/qli/MAILI/Makefile.am
++++ b/qcom/qli/MAILI/Makefile.am
+@@ -3,7 +3,7 @@ AM_CFLAGS = -Wall -Werror
+ config_acdbdata = acdbdata/acdb_cal.acdb\
+ 		 acdbdata/workspaceFileXml.qwsp
+ 
+-config_acdbdatadir = $(sysconfdir)/acdbdata/MAILI/
++config_acdbdatadir = $(audioreachdatadir)/acdbdata/MAILI/
+ config_acdbdata_DATA = $(config_acdbdata)
+ 
+ config_carddef = card-defs.xml
 diff --git a/qcom/qli/X1E80100/Makefile.am b/qcom/qli/X1E80100/Makefile.am
 index 79fe460..168cd3d 100644
 --- a/qcom/qli/X1E80100/Makefile.am
@@ -155,13 +170,17 @@ diff --git a/qcom/qli/nord/Makefile.am b/qcom/qli/nord/Makefile.am
 index be3d231..30aa99b 100644
 --- a/qcom/qli/nord/Makefile.am
 +++ b/qcom/qli/nord/Makefile.am
-@@ -7,5 +7,5 @@ AM_CFLAGS = -Wall -Werror
+@@ -7,8 +7,8 @@ AM_CFLAGS = -Wall -Werror
  config_acdbdata = acdbdata/acdb_cal.acdb\
  		 acdbdata/workspaceFileXml.qwsp
  
 -config_acdbdatadir = $(sysconfdir)/acdbdata/NORD_RIDE/
 +config_acdbdatadir = $(audioreachdatadir)/acdbdata/NORD_RIDE/
  config_acdbdata_DATA = $(config_acdbdata)
+ 
+-config_acdbdata_rrddir = $(sysconfdir)/acdbdata/NORD_RRD/
++config_acdbdata_rrddir = $(audioreachdatadir)/acdbdata/NORD_RRD/
+ config_acdbdata_rrd_DATA = $(config_acdbdata)
 diff --git a/qcom/qli/qcm6490/Makefile.am b/qcom/qli/qcm6490/Makefile.am
 index e0ebc31..7e50b4e 100644
 --- a/qcom/qli/qcm6490/Makefile.am
@@ -280,6 +299,19 @@ index e7e4542..f158483 100644
  
 -config_acdbdatadir = $(sysconfdir)/acdbdata/SM8750_MTP/
 +config_acdbdatadir = $(audioreachdatadir)/acdbdata/SM8750_MTP/
+ config_acdbdata_DATA = $(config_acdbdata)
+ 
+ config_carddef = card-defs.xml
+diff --git a/qcom/qli/talos_lyra/Makefile.am b/qcom/qli/talos_lyra/Makefile.am
+index f751831..4fa8daa 100644
+--- a/qcom/qli/talos_lyra/Makefile.am
++++ b/qcom/qli/talos_lyra/Makefile.am
+@@ -3,7 +3,7 @@ AM_CFLAGS = -Wall -Werror
+ config_acdbdata = acdbdata/acdb_cal.acdb\
+ 		 acdbdata/workspaceFileXml.qwsp
+ 
+-config_acdbdatadir = $(sysconfdir)/acdbdata/qcs615_snd_card/
++config_acdbdatadir = $(audioreachdatadir)/acdbdata/qcs615_snd_card/
  config_acdbdata_DATA = $(config_acdbdata)
  
  config_carddef = card-defs.xml

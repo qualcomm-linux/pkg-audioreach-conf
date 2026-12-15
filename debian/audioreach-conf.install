@@ -4,6 +4,7 @@ qcom/qli/GLYMUR/card-defs.xml usr/share/audioreach/GLYMUR
 qcom/qli/HAWI/card-defs.xml usr/share/audioreach/HAWI
 qcom/qli/Kaanapali/card-defs.xml usr/share/audioreach/Kaanapali
 qcom/qli/MAHUA/card-defs.xml usr/share/audioreach/MAHUA
+qcom/qli/MAILI/card-defs.xml usr/share/audioreach/MAILI
 qcom/qli/X1E80100/card-defs.xml usr/share/audioreach/X1E80100
 qcom/qli/arduino_monza/card-defs.xml usr/share/audioreach/arduino_monza
 qcom/qli/qcm6490/card-defs.xml usr/share/audioreach/qcm6490
@@ -15,3 +16,4 @@ qcom/qli/qcs9100/card-defs.xml usr/share/audioreach/qcs9100
 qcom/qli/shikra_cqs/card-defs.xml usr/share/audioreach/shikra_cqs
 qcom/qli/shikra_iqs/card-defs.xml usr/share/audioreach/shikra_iqs
 qcom/qli/sm8750/card-defs.xml usr/share/audioreach/sm8750
+qcom/qli/talos_lyra/card-defs.xml usr/share/audioreach/talos_lyra
