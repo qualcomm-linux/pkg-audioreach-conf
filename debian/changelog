@@ -1,8 +1,9 @@
-audioreach-conf (1.3.0-0qli1~bpo13+1~) UNRELEASED; urgency=medium
+audioreach-conf (1.3.0-0qli1~bpo13+1) trixie; urgency=medium
 
+  [ Lukas Märdian ]
   * Rebuild for trixie.
 
- -- Lukas Märdian <lukas.maerdian@oss.qualcomm.com>  Tue, 15 Dec 2026 11:33:05 +0100
+ -- Debusine Action Bot <noreply@bot.invalid>  Tue, 15 Dec 2026 10:36:41 +0000
 
 audioreach-conf (1.3.0-0qli1) forky; urgency=medium
 
