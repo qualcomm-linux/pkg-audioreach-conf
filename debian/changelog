@@ -1,8 +1,8 @@
 audioreach-conf (1.3.0-0qli1~bpo13+1~) UNRELEASED; urgency=medium
 
-  * Unreleased changes
+  * Rebuild for trixie.
 
- -- Debusine Action Bot <noreply@bot.invalid>  Wed, 25 Nov 2026 12:17:30 +0000
+ -- Lukas Märdian <lukas.maerdian@oss.qualcomm.com>  Tue, 15 Dec 2026 11:33:05 +0100
 
 audioreach-conf (1.3.0-0qli1) forky; urgency=medium
 
