@@ -27,6 +27,7 @@ Signed-off-by: Ali Erdinc Koroglu <ali.koroglu@oss.qualcomm.com>
  qcom/qli/HAWI/Makefile.am          | 2 +-
  qcom/qli/Kaanapali/Makefile.am     | 2 +-
  qcom/qli/MAHUA/Makefile.am         | 2 +-
+ qcom/qli/MAILI/Makefile.am         | 2 +-
  qcom/qli/X1E80100/Makefile.am      | 2 +-
  qcom/qli/arduino_monza/Makefile.am | 2 +-
  qcom/qli/qcm6490/Makefile.am       | 2 +-
@@ -38,7 +39,8 @@ Signed-off-by: Ali Erdinc Koroglu <ali.koroglu@oss.qualcomm.com>
  qcom/qli/shikra_cqs/Makefile.am    | 2 +-
  qcom/qli/shikra_iqs/Makefile.am    | 2 +-
  qcom/qli/sm8750/Makefile.am        | 2 +-
- 17 files changed, 17 insertions(+), 17 deletions(-)
+ qcom/qli/talos_lyra/Makefile.am    | 2 +-
+ 19 files changed, 19 insertions(+), 19 deletions(-)
 
 diff --git a/linux/reference/Makefile.am b/linux/reference/Makefile.am
 index f670368..763a04c 100644
@@ -102,6 +104,17 @@ index e433ac5..e5586b8 100644
 --- a/qcom/qli/MAHUA/Makefile.am
 +++ b/qcom/qli/MAHUA/Makefile.am
 @@ -12,5 +12,5 @@ config_acdbdata_DATA = $(config_acdbdata)
+ 
+ config_carddef = card-defs.xml
+ 
+-config_carddefdir = $(sysconfdir)
++config_carddefdir = $(audioreachconfdir)
+ config_carddef_DATA = $(config_carddef)
+diff --git a/qcom/qli/MAILI/Makefile.am b/qcom/qli/MAILI/Makefile.am
+index fa5f70a..70d5de4 100644
+--- a/qcom/qli/MAILI/Makefile.am
++++ b/qcom/qli/MAILI/Makefile.am
+@@ -8,5 +8,5 @@ config_acdbdata_DATA = $(config_acdbdata)
  
  config_carddef = card-defs.xml
  
@@ -223,6 +236,17 @@ index f158483..eeff8b1 100644
 --- a/qcom/qli/sm8750/Makefile.am
 +++ b/qcom/qli/sm8750/Makefile.am
 @@ -12,5 +12,5 @@ config_acdbdata_DATA = $(config_acdbdata)
+ 
+ config_carddef = card-defs.xml
+ 
+-config_carddefdir = $(sysconfdir)
++config_carddefdir = $(audioreachconfdir)
+ config_carddef_DATA = $(config_carddef)
+diff --git a/qcom/qli/talos_lyra/Makefile.am b/qcom/qli/talos_lyra/Makefile.am
+index 4fa8daa..52c5a9e 100644
+--- a/qcom/qli/talos_lyra/Makefile.am
++++ b/qcom/qli/talos_lyra/Makefile.am
+@@ -8,5 +8,5 @@ config_acdbdata_DATA = $(config_acdbdata)
  
  config_carddef = card-defs.xml
  
