@@ -26,10 +26,284 @@ Package: audioreach-calibration-data
 Architecture: all
 Depends:
  ${misc:Depends},
-Description: AudioReach topology and calibration data
- Provides vendor-, chipset-, and board-specific data used by
- AudioReach components, including calibration key-value
- definitions for audio use cases.
+ audioreach-calibration-data-arduino-monza,
+ audioreach-calibration-data-glymur,
+ audioreach-calibration-data-hawi,
+ audioreach-calibration-data-kaanapali,
+ audioreach-calibration-data-mahua,
+ audioreach-calibration-data-maili,
+ audioreach-calibration-data-nord,
+ audioreach-calibration-data-qcm6490,
+ audioreach-calibration-data-qcs615,
+ audioreach-calibration-data-qcs8275,
+ audioreach-calibration-data-qcs8300,
+ audioreach-calibration-data-qcs9075,
+ audioreach-calibration-data-qcs9100,
+ audioreach-calibration-data-shikra-cqs,
+ audioreach-calibration-data-shikra-iqs,
+ audioreach-calibration-data-sm8750,
+ audioreach-calibration-data-talos-lyra,
+ audioreach-calibration-data-x1e80100,
+Description: AudioReach topology and calibration data (all targets)
+ Metapackage that installs the AudioReach calibration data of every
+ supported target, by depending on the audioreach-calibration-data-<target>
+ packages. It also provides the /etc/acdbdata compatibility symlink.
+ .
+ On a device only the package of its own target is needed. Installing that
+ package alone allows another implementation of it, for example one with
+ vendor-tuned data, to be used instead.
+
+Package: audioreach-calibration-data-arduino-monza
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for Arduino Monza and Monaco Gertrude
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: Arduino Monza and Monaco Gertrude.
+
+Package: audioreach-calibration-data-glymur
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for Glymur
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: Glymur.
+
+Package: audioreach-calibration-data-hawi
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for Hawi
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: Hawi.
+
+Package: audioreach-calibration-data-kaanapali
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for Kaanapali
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: Kaanapali.
+
+Package: audioreach-calibration-data-mahua
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for Mahua
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: Mahua.
+
+Package: audioreach-calibration-data-maili
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for Maili
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: Maili.
+
+Package: audioreach-calibration-data-nord
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for Nord (NORD_RIDE and NORD_RRD)
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: Nord (NORD_RIDE and NORD_RRD).
+
+Package: audioreach-calibration-data-qcm6490
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for QCM6490 and QCS6490 (RB3 Gen 2, IDP)
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: QCM6490 and QCS6490 (RB3 Gen 2, IDP).
+
+Package: audioreach-calibration-data-qcs615
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for QCS615 (Talos EVK)
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: QCS615 (Talos EVK).
+
+Package: audioreach-calibration-data-qcs8275
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for QCS8275 (Monaco EVK)
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: QCS8275 (Monaco EVK).
+
+Package: audioreach-calibration-data-qcs8300
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for QCS8300
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: QCS8300.
+
+Package: audioreach-calibration-data-qcs9075
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for QCS9075 (Lemans EVK)
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: QCS9075 (Lemans EVK).
+
+Package: audioreach-calibration-data-qcs9100
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for QCS9100
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: QCS9100.
+
+Package: audioreach-calibration-data-shikra-cqs
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for Shikra CQS EVK
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: Shikra CQS EVK.
+
+Package: audioreach-calibration-data-shikra-iqs
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for Shikra IQS EVK
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: Shikra IQS EVK.
+
+Package: audioreach-calibration-data-sm8750
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for SM8750 (MTP)
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: SM8750 (MTP).
+
+Package: audioreach-calibration-data-talos-lyra
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for Talos Lyra (QCS615 sound card)
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: Talos Lyra (QCS615 sound card).
+
+Package: audioreach-calibration-data-x1e80100
+Architecture: all
+Depends:
+ ${misc:Depends},
+Replaces:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Breaks:
+ audioreach-calibration-data (<< 1.3.0-0qli2~),
+Description: AudioReach calibration data for X1E80100
+ Provides the board-specific data used by AudioReach components on this
+ target, including calibration key-value definitions for audio use cases.
+ .
+ Target: X1E80100.
 
 Package: audioreach-kvh2xml-dev
 Architecture: any
