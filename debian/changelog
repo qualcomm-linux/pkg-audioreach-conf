@@ -1,6 +1,8 @@
 audioreach-conf (1.3.0-0qli2~) UNRELEASED; urgency=medium
 
-  * Unreleased changes
+  * d/control: Split audioreach-calibration-data into one package per target,
+    audioreach-calibration-data-<target>. audioreach-calibration-data remains
+    as a metapackage that depends on all of them.
 
  -- Debusine Action Bot <noreply@bot.invalid>  Tue, 15 Dec 2026 08:40:17 +0000
 
